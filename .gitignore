@@ -1,0 +1,21 @@
+DataSet_Misinfo_FAKE.csv
+DataSet_Misinfo_TRUE.csv
+pipline DecisionTreeClassifier.pkl
+pipline LogisticRegression.pkl
+pipline MultinomialNB.pkl
+pipline RandomForestClassifier.pkl
+pipline SVC.pkl
+pipline bert-base-cased/config.json
+pipline bert-base-cased/hyperparameters.json
+pipline bert-base-cased/model.safetensors
+pipline bert-base-cased/special_tokens_map.json
+pipline bert-base-cased/tokenizer_config.json
+pipline bert-base-cased/tokenizer.json
+pipline bert-base-cased/vocab.txt
+pipline xlnet-base-cased/config.json
+pipline xlnet-base-cased/hyperparameters.json
+pipline xlnet-base-cased/model.safetensors
+pipline xlnet-base-cased/special_tokens_map.json
+pipline xlnet-base-cased/spiece.model
+pipline xlnet-base-cased/tokenizer_config.json
+pipline xlnet-base-cased/tokenizer.json
